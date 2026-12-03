@@ -1,10 +1,10 @@
 # apple-id-page## 🍎 共享 Apple ID
 
 <!-- apple starts -->
-| `harry.williams@me.com` | 英区 |
-| `robert.white@icloud.com` | 美区 |
-| `michael.brown@me.com` | 美区 |
-| `john.smith2024@icloud.com` | 美区 |
-| `ng.xiaohui@me.com` | 新加坡 |
-| `fatima.hassan@gmail.com` | 阿联酋 |
+| `giulia.rossi@gmail.com` | 意大利 |
+| `lin.weizhen@icloud.com` | 台湾 |
+| `ahmed.ali@icloud.com` | 阿联酋 |
+| `hans.mueller@icloud.com` | 德区 |
+| `oliver.smith@icloud.com` | 英区 |
+| `sophia.brown@icloud.com` | 英区 |
 <!-- apple ends -->
