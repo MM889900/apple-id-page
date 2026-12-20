@@ -1,10 +1,10 @@
 # apple-id-page## 🍎 共享 Apple ID
 
 <!-- apple starts -->
-| `wang.xiaoming@icloud.com` | 港区 |
-| `ahmed.ali@icloud.com` | 阿联酋 |
-| `ong.jiawen@icloud.com` | 新加坡 |
-| `suzuki.aoi@icloud.com` | 日区 |
-| `nakamura.ren@me.com` | 日区 |
-| `luca.ferrari@icloud.com` | 意大利 |
+| `carlos.garcia@icloud.com` | 墨西哥 |
+| `george.jones@gmail.com` | 英区 |
+| `robert.white@icloud.com` | 美区 |
+| `jung.hyerin@gmail.com` | 韩区 |
+| `tanaka.yuki@icloud.com` | 日区 |
+| `cai.mingzhi@gmail.com` | 台湾 |
 <!-- apple ends -->
