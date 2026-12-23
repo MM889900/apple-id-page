@@ -1,10 +1,10 @@
 # apple-id-page## 🍎 共享 Apple ID
 
 <!-- apple starts -->
-| `luca.ferrari@icloud.com` | 意大利 |
-| `pierre.martin@icloud.com` | 法区 |
-| `cai.mingzhi@gmail.com` | 台湾 |
-| `zhang.mingming@icloud.com` | 港区 |
-| `ong.jiawen@icloud.com` | 新加坡 |
-| `anna.schmidt@gmail.com` | 德区 |
+| `emily.jones88@gmail.com` | 美区 |
+| `kim.jisoo@icloud.com` | 韩区 |
+| `jung.hyerin@gmail.com` | 韩区 |
+| `ahmed.ali@icloud.com` | 阿联酋 |
+| `nakamura.ren@me.com` | 日区 |
+| `john.smith2024@icloud.com` | 美区 |
 <!-- apple ends -->
