@@ -1,10 +1,10 @@
 # apple-id-page## 🍎 共享 Apple ID
 
 <!-- apple starts -->
-| `yamamoto.kenji@me.com` | 日区 |
-| `pierre.martin@icloud.com` | 法区 |
-| `tan.jiaming@gmail.com` | 新加坡 |
-| `ahmed.ali@icloud.com` | 阿联酋 |
-| `oliver.smith@icloud.com` | 英区 |
-| `ng.xiaohui@me.com` | 新加坡 |
+| `ong.jiawen@icloud.com` | 新加坡 |
+| `lim.weijie@icloud.com` | 新加坡 |
+| `sophia.brown@icloud.com` | 英区 |
+| `tanaka.yuki@icloud.com` | 日区 |
+| `li.weiwei@me.com` | 港区 |
+| `goh.mingwei@gmail.com` | 新加坡 |
 <!-- apple ends -->
