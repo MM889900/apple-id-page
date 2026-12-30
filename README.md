@@ -2,9 +2,9 @@
 
 <!-- apple starts -->
 | `michael.brown@me.com` | 美区 |
-| `yamamoto.kenji@me.com` | 日区 |
-| `patricia.harris@me.com` | 美区 |
-| `lin.weizhen@icloud.com` | 台湾 |
-| `pierre.martin@icloud.com` | 法区 |
+| `giulia.rossi@gmail.com` | 意大利 |
+| `ong.jiawen@icloud.com` | 新加坡 |
+| `jung.hyerin@gmail.com` | 韩区 |
 | `george.jones@gmail.com` | 英区 |
+| `sophia.brown@icloud.com` | 英区 |
 <!-- apple ends -->
