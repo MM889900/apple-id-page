@@ -1,10 +1,10 @@
 # apple-id-page## 🍎 共享 Apple ID
 
 <!-- apple starts -->
-| `lee.jiyeon@me.com` | 韩区 |
-| `george.jones@gmail.com` | 英区 |
-| `wang.xiaoming@icloud.com` | 港区 |
-| `park.minho@gmail.com` | 韩区 |
+| `goh.mingwei@gmail.com` | 新加坡 |
+| `li.weiwei@me.com` | 港区 |
 | `anna.schmidt@gmail.com` | 德区 |
-| `harry.williams@me.com` | 英区 |
+| `james.thomas@me.com` | 美区 |
+| `nakamura.ren@me.com` | 日区 |
+| `carlos.garcia@icloud.com` | 墨西哥 |
 <!-- apple ends -->
